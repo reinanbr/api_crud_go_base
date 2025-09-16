@@ -1,0 +1,75 @@
+# Binários
+api_crud_go_base
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Arquivos de teste
+*.test
+
+# Output de coverage
+*.out
+*.zip
+
+# Banco de dados SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+api.log
+
+# Dependências do Go
+vendor/
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.metals/
+.scala-build/
+# Sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Arquivos temporários
+tmp/
+temp/
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Gatling
+results/
+target/
+
+# Docker
+.dockerignore
+
+# Air (live reload)
+tmp/
+.air.toml
+
+# Arquivos de backup
+*.bak
+*.backup
+
+# Certificados
+*.pem
+*.key
+*.crt
+
+# Cache do Go
+go.sum.backup
